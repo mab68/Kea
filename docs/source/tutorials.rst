@@ -11,6 +11,7 @@ Tutorials
    tutorials/3_powerspectra_1d
    tutorials/4_masking
    tutorials/5_noise
+   tutorials/6_xspectra
 
 .. toctree::
    :maxdepth: 2
@@ -26,3 +27,4 @@ Tutorials
 
    additional_details/equivalent_spectrum
    additional_details/sf_stencil
+   additional_details/sf_stencil_2d
