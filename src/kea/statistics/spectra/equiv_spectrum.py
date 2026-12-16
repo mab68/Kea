@@ -160,7 +160,7 @@ def esf_integrated_spectrum(
     ## Interpolate onto the Fourier wavenumbers if requested:
     if fourier_wavenumbers is not None:
         nyq = np.nanmax(ke)
-        _, esf = fitting.interpolate_1d_function(ke, esf, fourier_wavenumbers, x_log=True, y_log=True)
+        _, esf = fitting.interpolate_1d_function(ke, esf, fourier_wavenumbers[fourier_wavenumbers<=nyq], x_log=True, y_log=True)
         ke, corrected_esf = fitting.interpolate_1d_function(ke, corrected_esf, fourier_wavenumbers[fourier_wavenumbers<=nyq], x_log=True, y_log=True)
 
     ## TODO: Filter out the equivalent nyquist condition
